@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Pentru citarea cartii, utilizati referinta bibliografica preferata."
+title: "Biblioteca Liviu Săpunaru"
+type: dataset
+authors:
+  - family-names: "Săpunaru"
+    given-names: "Liviu"
+url: "https://liviusapunaru.github.io/biblioteca/"
+preferred-citation:
+  type: book
+  title: "După muncă. IA, capitalul și noua contradicție socială. Doctrina productivității comune"
+  authors:
+    - family-names: "Săpunaru"
+      given-names: "Liviu"
+  year: 2026
+  isbn: "978-973-0-44485-8"
+  url: "https://liviusapunaru.github.io/biblioteca/"
+  languages:
+    - ron
+keywords:
+  - artificial intelligence
+  - future of work
+  - common productivity
+  - political economy
+  - automation
+  - capital
+  - income distribution
+  - social rights
+  - inteligență artificială
+  - doctrina productivității comune
